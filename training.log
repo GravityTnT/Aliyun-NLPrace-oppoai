@@ -1,0 +1,169 @@
+2025-06-20 09:25:12,722 - mycode.utils - INFO -  ѵ������С: 0
+2025-06-20 09:25:12,727 - root - INFO -  �ʻ���ѱ�����: .\user_data\model_data\vocab.pt
+2025-06-20 09:51:28,263 - mycode.utils - INFO -  ѵ������С: 100000
+2025-06-20 09:51:28,277 - root - INFO -  �ʻ���ѱ�����: .\user_data\model_data\vocab.pt
+2025-06-20 09:51:28,278 - mycode.utils - INFO -  ʹ���豸: cpu
+2025-06-20 09:51:28,445 - mycode.utils - INFO -  ��ʼѵ��...
+2025-06-20 09:52:09,321 - mycode.utils - INFO - Epoch  [1/10]  | Batch [0/1563] | Loss: 0.7233  | Acc: 0.3750
+2025-06-20 09:58:12,868 - mycode.utils - INFO - Epoch  [1/10]  | Batch [100/1563] | Loss: 0.6552  | Acc: 0.6094
+2025-06-20 10:04:00,717 - mycode.utils - INFO - Epoch  [1/10]  | Batch [200/1563] | Loss: 0.5276  | Acc: 0.7656
+2025-06-20 10:09:44,154 - mycode.utils - INFO - Epoch  [1/10]  | Batch [300/1563] | Loss: 0.4963  | Acc: 0.7344
+2025-06-20 10:15:27,373 - mycode.utils - INFO - Epoch  [1/10]  | Batch [400/1563] | Loss: 0.5957  | Acc: 0.6875
+2025-06-20 10:17:58,246 - mycode.utils - INFO -  ѵ������С: 100000
+2025-06-20 10:17:58,261 - root - INFO -  �ʻ���ѱ�����: .\user_data\model_data\vocab.pt
+2025-06-20 10:17:58,262 - mycode.utils - INFO -  ʹ���豸: cpu
+2025-06-20 10:17:58,430 - mycode.utils - INFO -  ��ʼѵ��...
+2025-06-20 10:18:38,197 - mycode.utils - INFO - Epoch  [1/10]  | Batch [0/1563] | Loss: 0.7233  | Acc: 0.3750
+2025-06-20 10:23:27,685 - mycode.utils - INFO - Epoch  [1/10]  | Batch [100/1563] | Loss: 0.6552  | Acc: 0.6094
+2025-06-20 10:28:21,232 - mycode.utils - INFO - Epoch  [1/10]  | Batch [200/1563] | Loss: 0.5276  | Acc: 0.7656
+2025-06-20 10:33:21,632 - mycode.utils - INFO - Epoch  [1/10]  | Batch [300/1563] | Loss: 0.4963  | Acc: 0.7344
+2025-06-20 10:38:28,434 - mycode.utils - INFO - Epoch  [1/10]  | Batch [400/1563] | Loss: 0.5957  | Acc: 0.6875
+2025-06-20 10:43:48,717 - mycode.utils - INFO - Epoch  [1/10]  | Batch [500/1563] | Loss: 0.5059  | Acc: 0.6875
+2025-06-20 10:48:49,301 - mycode.utils - INFO - Epoch  [1/10]  | Batch [600/1563] | Loss: 0.4757  | Acc: 0.8125
+2025-06-20 10:54:05,015 - mycode.utils - INFO - Epoch  [1/10]  | Batch [700/1563] | Loss: 0.6447  | Acc: 0.6250
+2025-06-20 10:59:19,014 - mycode.utils - INFO - Epoch  [1/10]  | Batch [800/1563] | Loss: 0.5892  | Acc: 0.6875
+2025-06-20 11:04:37,850 - mycode.utils - INFO - Epoch  [1/10]  | Batch [900/1563] | Loss: 0.5665  | Acc: 0.7031
+2025-06-20 11:10:22,834 - mycode.utils - INFO - Epoch  [1/10]  | Batch [1000/1563] | Loss: 0.6798  | Acc: 0.5781
+2025-06-20 11:15:51,131 - mycode.utils - INFO - Epoch  [1/10]  | Batch [1100/1563] | Loss: 0.5445  | Acc: 0.6719
+2025-06-20 11:21:18,035 - mycode.utils - INFO - Epoch  [1/10]  | Batch [1200/1563] | Loss: 0.6316  | Acc: 0.6250
+2025-06-20 11:26:44,112 - mycode.utils - INFO - Epoch  [1/10]  | Batch [1300/1563] | Loss: 0.5335  | Acc: 0.7656
+2025-12-16 14:33:14,155 - mycode.utils - INFO -  训练集大小: 100000
+2025-12-16 14:33:14,159 - root - INFO -  词汇表已保存至: ./user_data/model_data/vocab.pt
+2025-12-16 14:33:14,159 - mycode.utils - INFO -  使用设备: cpu
+2025-12-16 14:33:14,376 - mycode.utils - INFO -  开始训练...
+2025-12-16 14:33:17,299 - mycode.utils - INFO - Epoch  [1/10]  | Batch [0/1563] | Loss: 0.7233  | Acc: 0.3750
+2025-12-16 14:37:12,179 - mycode.utils - INFO - Epoch  [1/10]  | Batch [100/1563] | Loss: 0.6552  | Acc: 0.6094
+2025-12-16 14:41:05,988 - mycode.utils - INFO - Epoch  [1/10]  | Batch [200/1563] | Loss: 0.5275  | Acc: 0.7656
+2025-12-16 14:47:18,322 - mycode.utils - INFO -  训练集大小: 100000
+2025-12-16 14:47:18,325 - root - INFO -  词汇表已保存至: ./user_data/model_data/vocab.pt
+2025-12-16 14:47:18,325 - mycode.utils - INFO -  使用设备: cpu
+2025-12-16 14:47:18,515 - mycode.utils - INFO -  开始训练...
+2025-12-16 14:47:21,425 - mycode.utils - INFO - Epoch  [1/1]  | Batch [0/1563] | Loss: 0.7233  | Acc: 0.3750
+2025-12-16 14:49:05,309 - mycode.utils - INFO -  训练集大小: 100000
+2025-12-16 14:49:05,313 - root - INFO -  词汇表已保存至: ./user_data/model_data/vocab.pt
+2025-12-16 14:49:05,313 - mycode.utils - INFO -  使用设备: cpu
+2025-12-16 14:49:05,504 - mycode.utils - INFO -  开始训练...
+2025-12-16 14:49:08,161 - mycode.utils - INFO - Epoch  [1/1]  | Batch [0/1563] | Loss: 0.7233  | BatchAcc: 0.3750
+2025-12-16 14:53:28,580 - mycode.utils - INFO -  训练集大小: 100000
+2025-12-16 14:53:28,583 - root - INFO -  词汇表已保存至: ./user_data/model_data/vocab.pt
+2025-12-16 14:53:28,584 - mycode.utils - INFO -  使用设备: cpu
+2025-12-16 14:53:28,774 - mycode.utils - INFO -  开始训练...
+2025-12-16 14:53:31,473 - mycode.utils - INFO - Epoch  [1/1]  | Batch [0/1563] | Loss: 0.7233  | BatchAcc: 0.3750
+2025-12-16 14:59:43,337 - mycode.utils - INFO -  训练集大小: 100000
+2025-12-16 14:59:43,342 - root - INFO -  词汇表已保存至: ./user_data/model_data/vocab.pt
+2025-12-16 14:59:43,343 - mycode.utils - INFO -  使用设备: cuda
+2025-12-16 15:09:21,793 - mycode.utils - INFO -  训练集大小: 100000
+2025-12-16 15:09:21,796 - root - INFO -  词汇表已保存至: ./user_data/model_data/vocab.pt
+2025-12-16 15:09:21,797 - mycode.utils - INFO -  使用设备: cuda
+2025-12-16 15:30:53,252 - mycode.utils - INFO -  训练集大小: 100000
+2025-12-16 15:30:53,258 - root - INFO -  词汇表已保存至: ./user_data/model_data/vocab.pt
+2025-12-16 15:30:53,258 - mycode.utils - INFO -  使用设备: cuda
+2025-12-16 15:30:54,013 - mycode.utils - INFO -  开始训练...
+2025-12-16 15:30:54,250 - mycode.utils - INFO - Epoch  [1/1]  | Batch [0/1563] | Loss: 0.7080  | BatchAcc: 0.4375
+2025-12-16 15:31:01,490 - mycode.utils - INFO - Epoch  [1/1]  | Batch [100/1563] | Loss: 0.6443  | BatchAcc: 0.5938
+2025-12-16 15:31:08,777 - mycode.utils - INFO - Epoch  [1/1]  | Batch [200/1563] | Loss: 0.5324  | BatchAcc: 0.7188
+2025-12-16 15:31:16,039 - mycode.utils - INFO - Epoch  [1/1]  | Batch [300/1563] | Loss: 0.5007  | BatchAcc: 0.7812
+2025-12-16 15:31:23,384 - mycode.utils - INFO - Epoch  [1/1]  | Batch [400/1563] | Loss: 0.6006  | BatchAcc: 0.7188
+2025-12-16 15:31:30,749 - mycode.utils - INFO - Epoch  [1/1]  | Batch [500/1563] | Loss: 0.5169  | BatchAcc: 0.7031
+2025-12-16 15:31:38,133 - mycode.utils - INFO - Epoch  [1/1]  | Batch [600/1563] | Loss: 0.4722  | BatchAcc: 0.7500
+2025-12-16 15:31:45,504 - mycode.utils - INFO - Epoch  [1/1]  | Batch [700/1563] | Loss: 0.6558  | BatchAcc: 0.5781
+2025-12-16 15:31:52,967 - mycode.utils - INFO - Epoch  [1/1]  | Batch [800/1563] | Loss: 0.5847  | BatchAcc: 0.7031
+2025-12-16 15:32:00,587 - mycode.utils - INFO - Epoch  [1/1]  | Batch [900/1563] | Loss: 0.5512  | BatchAcc: 0.7500
+2025-12-16 15:32:08,423 - mycode.utils - INFO - Epoch  [1/1]  | Batch [1000/1563] | Loss: 0.6358  | BatchAcc: 0.6250
+2025-12-16 15:32:16,314 - mycode.utils - INFO - Epoch  [1/1]  | Batch [1100/1563] | Loss: 0.5244  | BatchAcc: 0.6406
+2025-12-16 15:32:24,296 - mycode.utils - INFO - Epoch  [1/1]  | Batch [1200/1563] | Loss: 0.6515  | BatchAcc: 0.5938
+2025-12-16 15:32:32,316 - mycode.utils - INFO - Epoch  [1/1]  | Batch [1300/1563] | Loss: 0.5332  | BatchAcc: 0.7969
+2025-12-16 15:32:40,358 - mycode.utils - INFO - Epoch  [1/1]  | Batch [1400/1563] | Loss: 0.4744  | BatchAcc: 0.7344
+2025-12-16 15:32:48,430 - mycode.utils - INFO - Epoch  [1/1]  | Batch [1500/1563] | Loss: 0.5876  | BatchAcc: 0.6562
+2025-12-16 15:32:53,434 - mycode.utils - INFO - Epoch  [1/1]  完成 | 平均损失: 0.5522 | 准确率: 0.7100
+2025-12-16 15:32:53,484 - mycode.utils - INFO -  模型已保存至: ./user_data/model_data/semantic_match_model.pt
+2025-12-16 15:36:03,037 - mycode.utils - INFO -  训练集大小: 100000
+2025-12-16 15:36:03,042 - root - INFO -  词汇表已保存至: ./user_data/model_data/vocab.pt
+2025-12-16 15:36:03,043 - mycode.utils - INFO -  使用设备: cuda
+2025-12-16 15:36:03,613 - mycode.utils - INFO -  开始训练...
+2025-12-16 15:36:03,856 - mycode.utils - INFO - Epoch  [1/5]  | Batch [0/1563] | Loss: 0.7083  | BatchAcc: 0.3906
+2025-12-16 15:36:11,142 - mycode.utils - INFO - Epoch  [1/5]  | Batch [100/1563] | Loss: 0.6485  | BatchAcc: 0.6094
+2025-12-16 15:36:18,594 - mycode.utils - INFO - Epoch  [1/5]  | Batch [200/1563] | Loss: 0.5448  | BatchAcc: 0.7188
+2025-12-16 15:36:25,884 - mycode.utils - INFO - Epoch  [1/5]  | Batch [300/1563] | Loss: 0.5111  | BatchAcc: 0.7656
+2025-12-16 15:36:33,221 - mycode.utils - INFO - Epoch  [1/5]  | Batch [400/1563] | Loss: 0.5747  | BatchAcc: 0.6719
+2025-12-16 15:36:40,419 - mycode.utils - INFO - Epoch  [1/5]  | Batch [500/1563] | Loss: 0.5127  | BatchAcc: 0.7344
+2025-12-16 15:36:47,766 - mycode.utils - INFO - Epoch  [1/5]  | Batch [600/1563] | Loss: 0.4844  | BatchAcc: 0.7031
+2025-12-16 15:36:55,166 - mycode.utils - INFO - Epoch  [1/5]  | Batch [700/1563] | Loss: 0.6729  | BatchAcc: 0.5938
+2025-12-16 15:37:02,637 - mycode.utils - INFO - Epoch  [1/5]  | Batch [800/1563] | Loss: 0.6062  | BatchAcc: 0.6562
+2025-12-16 15:37:10,383 - mycode.utils - INFO - Epoch  [1/5]  | Batch [900/1563] | Loss: 0.5446  | BatchAcc: 0.7031
+2025-12-16 15:37:18,315 - mycode.utils - INFO - Epoch  [1/5]  | Batch [1000/1563] | Loss: 0.6525  | BatchAcc: 0.6406
+2025-12-16 15:37:26,253 - mycode.utils - INFO - Epoch  [1/5]  | Batch [1100/1563] | Loss: 0.5625  | BatchAcc: 0.6406
+2025-12-16 15:37:34,191 - mycode.utils - INFO - Epoch  [1/5]  | Batch [1200/1563] | Loss: 0.6391  | BatchAcc: 0.6094
+2025-12-16 15:37:42,016 - mycode.utils - INFO - Epoch  [1/5]  | Batch [1300/1563] | Loss: 0.5098  | BatchAcc: 0.7812
+2025-12-16 15:37:49,929 - mycode.utils - INFO - Epoch  [1/5]  | Batch [1400/1563] | Loss: 0.4481  | BatchAcc: 0.7969
+2025-12-16 15:37:57,822 - mycode.utils - INFO - Epoch  [1/5]  | Batch [1500/1563] | Loss: 0.5557  | BatchAcc: 0.7188
+2025-12-16 15:38:02,751 - mycode.utils - INFO - Epoch  [1/5]  完成 | 平均损失: 0.5448 | 准确率: 0.7182
+2025-12-16 15:38:02,883 - mycode.utils - INFO - Epoch  [2/5]  | Batch [0/1563] | Loss: 0.4733  | BatchAcc: 0.7812
+2025-12-16 15:38:10,845 - mycode.utils - INFO - Epoch  [2/5]  | Batch [100/1563] | Loss: 0.4766  | BatchAcc: 0.7969
+2025-12-16 15:38:18,880 - mycode.utils - INFO - Epoch  [2/5]  | Batch [200/1563] | Loss: 0.5473  | BatchAcc: 0.7188
+2025-12-16 15:38:26,847 - mycode.utils - INFO - Epoch  [2/5]  | Batch [300/1563] | Loss: 0.4908  | BatchAcc: 0.7812
+2025-12-16 15:38:34,834 - mycode.utils - INFO - Epoch  [2/5]  | Batch [400/1563] | Loss: 0.6008  | BatchAcc: 0.7188
+2025-12-16 15:38:42,790 - mycode.utils - INFO - Epoch  [2/5]  | Batch [500/1563] | Loss: 0.5277  | BatchAcc: 0.7500
+2025-12-16 15:38:50,766 - mycode.utils - INFO - Epoch  [2/5]  | Batch [600/1563] | Loss: 0.5609  | BatchAcc: 0.7031
+2025-12-16 15:38:58,730 - mycode.utils - INFO - Epoch  [2/5]  | Batch [700/1563] | Loss: 0.5846  | BatchAcc: 0.6875
+2025-12-16 15:39:06,729 - mycode.utils - INFO - Epoch  [2/5]  | Batch [800/1563] | Loss: 0.4459  | BatchAcc: 0.8125
+2025-12-16 15:39:14,676 - mycode.utils - INFO - Epoch  [2/5]  | Batch [900/1563] | Loss: 0.3897  | BatchAcc: 0.8594
+2025-12-16 15:39:22,715 - mycode.utils - INFO - Epoch  [2/5]  | Batch [1000/1563] | Loss: 0.4584  | BatchAcc: 0.7500
+2025-12-16 15:39:30,890 - mycode.utils - INFO - Epoch  [2/5]  | Batch [1100/1563] | Loss: 0.5240  | BatchAcc: 0.6719
+2025-12-16 15:39:39,070 - mycode.utils - INFO - Epoch  [2/5]  | Batch [1200/1563] | Loss: 0.4622  | BatchAcc: 0.8281
+2025-12-16 15:39:47,277 - mycode.utils - INFO - Epoch  [2/5]  | Batch [1300/1563] | Loss: 0.5490  | BatchAcc: 0.7344
+2025-12-16 15:39:55,284 - mycode.utils - INFO - Epoch  [2/5]  | Batch [1400/1563] | Loss: 0.4214  | BatchAcc: 0.7969
+2025-12-16 15:40:03,264 - mycode.utils - INFO - Epoch  [2/5]  | Batch [1500/1563] | Loss: 0.3562  | BatchAcc: 0.8281
+2025-12-16 15:40:08,189 - mycode.utils - INFO - Epoch  [2/5]  完成 | 平均损失: 0.4769 | 准确率: 0.7686
+2025-12-16 15:40:08,312 - mycode.utils - INFO - Epoch  [3/5]  | Batch [0/1563] | Loss: 0.4193  | BatchAcc: 0.7344
+2025-12-16 15:40:16,394 - mycode.utils - INFO - Epoch  [3/5]  | Batch [100/1563] | Loss: 0.4562  | BatchAcc: 0.7969
+2025-12-16 15:40:25,090 - mycode.utils - INFO - Epoch  [3/5]  | Batch [200/1563] | Loss: 0.4841  | BatchAcc: 0.7344
+2025-12-16 15:40:33,289 - mycode.utils - INFO - Epoch  [3/5]  | Batch [300/1563] | Loss: 0.3434  | BatchAcc: 0.8750
+2025-12-16 15:40:41,252 - mycode.utils - INFO - Epoch  [3/5]  | Batch [400/1563] | Loss: 0.3948  | BatchAcc: 0.7812
+2025-12-16 15:40:49,258 - mycode.utils - INFO - Epoch  [3/5]  | Batch [500/1563] | Loss: 0.5136  | BatchAcc: 0.7344
+2025-12-16 15:40:57,325 - mycode.utils - INFO - Epoch  [3/5]  | Batch [600/1563] | Loss: 0.4295  | BatchAcc: 0.8438
+2025-12-16 15:41:05,535 - mycode.utils - INFO - Epoch  [3/5]  | Batch [700/1563] | Loss: 0.4369  | BatchAcc: 0.7969
+2025-12-16 15:41:13,649 - mycode.utils - INFO - Epoch  [3/5]  | Batch [800/1563] | Loss: 0.4468  | BatchAcc: 0.8125
+2025-12-16 15:41:21,914 - mycode.utils - INFO - Epoch  [3/5]  | Batch [900/1563] | Loss: 0.4210  | BatchAcc: 0.7969
+2025-12-16 15:41:30,062 - mycode.utils - INFO - Epoch  [3/5]  | Batch [1000/1563] | Loss: 0.3424  | BatchAcc: 0.8438
+2025-12-16 15:41:38,166 - mycode.utils - INFO - Epoch  [3/5]  | Batch [1100/1563] | Loss: 0.5424  | BatchAcc: 0.7188
+2025-12-16 15:41:46,976 - mycode.utils - INFO - Epoch  [3/5]  | Batch [1200/1563] | Loss: 0.4004  | BatchAcc: 0.8125
+2025-12-16 15:41:55,092 - mycode.utils - INFO - Epoch  [3/5]  | Batch [1300/1563] | Loss: 0.4065  | BatchAcc: 0.8125
+2025-12-16 15:42:03,069 - mycode.utils - INFO - Epoch  [3/5]  | Batch [1400/1563] | Loss: 0.4757  | BatchAcc: 0.7656
+2025-12-16 15:42:11,040 - mycode.utils - INFO - Epoch  [3/5]  | Batch [1500/1563] | Loss: 0.4205  | BatchAcc: 0.7656
+2025-12-16 15:42:15,989 - mycode.utils - INFO - Epoch  [3/5]  完成 | 平均损失: 0.4487 | 准确率: 0.7856
+2025-12-16 15:42:16,105 - mycode.utils - INFO - Epoch  [4/5]  | Batch [0/1563] | Loss: 0.4325  | BatchAcc: 0.7969
+2025-12-16 15:42:24,090 - mycode.utils - INFO - Epoch  [4/5]  | Batch [100/1563] | Loss: 0.4105  | BatchAcc: 0.7969
+2025-12-16 15:42:32,323 - mycode.utils - INFO - Epoch  [4/5]  | Batch [200/1563] | Loss: 0.4488  | BatchAcc: 0.7969
+2025-12-16 15:42:41,256 - mycode.utils - INFO - Epoch  [4/5]  | Batch [300/1563] | Loss: 0.4994  | BatchAcc: 0.7656
+2025-12-16 15:42:49,273 - mycode.utils - INFO - Epoch  [4/5]  | Batch [400/1563] | Loss: 0.3553  | BatchAcc: 0.8750
+2025-12-16 15:42:57,428 - mycode.utils - INFO - Epoch  [4/5]  | Batch [500/1563] | Loss: 0.3138  | BatchAcc: 0.8750
+2025-12-16 15:43:05,523 - mycode.utils - INFO - Epoch  [4/5]  | Batch [600/1563] | Loss: 0.5266  | BatchAcc: 0.7656
+2025-12-16 15:43:13,544 - mycode.utils - INFO - Epoch  [4/5]  | Batch [700/1563] | Loss: 0.4735  | BatchAcc: 0.7656
+2025-12-16 15:43:21,613 - mycode.utils - INFO - Epoch  [4/5]  | Batch [800/1563] | Loss: 0.4950  | BatchAcc: 0.7812
+2025-12-16 15:43:29,603 - mycode.utils - INFO - Epoch  [4/5]  | Batch [900/1563] | Loss: 0.4302  | BatchAcc: 0.8125
+2025-12-16 15:43:37,617 - mycode.utils - INFO - Epoch  [4/5]  | Batch [1000/1563] | Loss: 0.4261  | BatchAcc: 0.7656
+2025-12-16 15:43:45,651 - mycode.utils - INFO - Epoch  [4/5]  | Batch [1100/1563] | Loss: 0.3721  | BatchAcc: 0.8438
+2025-12-16 15:43:53,673 - mycode.utils - INFO - Epoch  [4/5]  | Batch [1200/1563] | Loss: 0.4614  | BatchAcc: 0.7969
+2025-12-16 15:44:01,761 - mycode.utils - INFO - Epoch  [4/5]  | Batch [1300/1563] | Loss: 0.4594  | BatchAcc: 0.8125
+2025-12-16 15:44:09,873 - mycode.utils - INFO - Epoch  [4/5]  | Batch [1400/1563] | Loss: 0.3158  | BatchAcc: 0.8438
+2025-12-16 15:44:17,952 - mycode.utils - INFO - Epoch  [4/5]  | Batch [1500/1563] | Loss: 0.3614  | BatchAcc: 0.8438
+2025-12-16 15:44:22,913 - mycode.utils - INFO - Epoch  [4/5]  完成 | 平均损失: 0.4276 | 准确率: 0.7992
+2025-12-16 15:44:23,033 - mycode.utils - INFO - Epoch  [5/5]  | Batch [0/1563] | Loss: 0.4186  | BatchAcc: 0.7969
+2025-12-16 15:44:31,126 - mycode.utils - INFO - Epoch  [5/5]  | Batch [100/1563] | Loss: 0.3153  | BatchAcc: 0.8594
+2025-12-16 15:44:39,183 - mycode.utils - INFO - Epoch  [5/5]  | Batch [200/1563] | Loss: 0.3845  | BatchAcc: 0.7969
+2025-12-16 15:44:47,344 - mycode.utils - INFO - Epoch  [5/5]  | Batch [300/1563] | Loss: 0.3976  | BatchAcc: 0.8125
+2025-12-16 15:44:55,554 - mycode.utils - INFO - Epoch  [5/5]  | Batch [400/1563] | Loss: 0.3828  | BatchAcc: 0.8125
+2025-12-16 15:45:03,634 - mycode.utils - INFO - Epoch  [5/5]  | Batch [500/1563] | Loss: 0.4884  | BatchAcc: 0.7812
+2025-12-16 15:45:11,959 - mycode.utils - INFO - Epoch  [5/5]  | Batch [600/1563] | Loss: 0.4775  | BatchAcc: 0.7344
+2025-12-16 15:45:20,223 - mycode.utils - INFO - Epoch  [5/5]  | Batch [700/1563] | Loss: 0.3884  | BatchAcc: 0.8125
+2025-12-16 15:45:28,477 - mycode.utils - INFO - Epoch  [5/5]  | Batch [800/1563] | Loss: 0.3816  | BatchAcc: 0.8594
+2025-12-16 15:45:36,647 - mycode.utils - INFO - Epoch  [5/5]  | Batch [900/1563] | Loss: 0.3592  | BatchAcc: 0.8750
+2025-12-16 15:45:44,750 - mycode.utils - INFO - Epoch  [5/5]  | Batch [1000/1563] | Loss: 0.3389  | BatchAcc: 0.8750
+2025-12-16 15:45:52,954 - mycode.utils - INFO - Epoch  [5/5]  | Batch [1100/1563] | Loss: 0.2452  | BatchAcc: 0.8906
+2025-12-16 15:46:01,066 - mycode.utils - INFO - Epoch  [5/5]  | Batch [1200/1563] | Loss: 0.3035  | BatchAcc: 0.9062
+2025-12-16 15:46:09,144 - mycode.utils - INFO - Epoch  [5/5]  | Batch [1300/1563] | Loss: 0.4837  | BatchAcc: 0.7969
+2025-12-16 15:46:17,182 - mycode.utils - INFO - Epoch  [5/5]  | Batch [1400/1563] | Loss: 0.4634  | BatchAcc: 0.7344
+2025-12-16 15:46:25,191 - mycode.utils - INFO - Epoch  [5/5]  | Batch [1500/1563] | Loss: 0.3891  | BatchAcc: 0.8750
+2025-12-16 15:46:30,163 - mycode.utils - INFO - Epoch  [5/5]  完成 | 平均损失: 0.4094 | 准确率: 0.8107
+2025-12-16 15:46:30,253 - mycode.utils - INFO -  模型已保存至: ./user_data/model_data/semantic_match_model.pt
